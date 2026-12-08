@@ -2,7 +2,7 @@
 
 # Nitin Kothiyal
 
-**Machine Learning Engineer · LLM & RAG Developer · Computer Vision Practitioner**
+**AI Engineer · LLM & RAG Developer · Computer Vision Practitioner**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitinkothiyal/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nitiiinn)
@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-I'm a **Machine Learning Engineer** currently learning agentic ai. I specialize in **Generative AI, LLMs, RAG pipelines,** and **Computer Vision** — turning cutting-edge research into production-ready applications.
+I'm an **AI Engineer** currently learning agentic ai. I specialize in **Generative AI, LLMs, RAG pipelines,** and **Computer Vision** — turning cutting-edge research into production-ready applications.
 
 - 🤖 Currently building with: LangChain · RAG · YOLOv8 · FastAPI
 - 🧠 Deep interest in: LLMs, Prompt Engineering, Real-time CV systems
